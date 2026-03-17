@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply min-h-screen text-slate-900 antialiased selection:bg-brand selection:text-white;
+    background-color: #f3f0ff;
+    background-image:
+      linear-gradient(45deg, #d8b4fe 25%, transparent 25%, transparent 75%, #d8b4fe 75%, #d8b4fe),
+      linear-gradient(45deg, #d8b4fe 25%, transparent 25%, transparent 75%, #d8b4fe 75%, #d8b4fe);
+    background-size: 60px 60px;
+    background-position: 0 0, 30px 30px;
+    background-blend-mode: multiply;
+    opacity: 0.95;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-2 bg-brand hover:bg-brand-dark text-white rounded-xl transition-all duration-300 font-semibold shadow-md active:scale-95 outline-none;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 bg-white/80 backdrop-blur-sm text-slate-800 border border-purple-200 rounded-xl focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all;
+  }
+
+  .card {
+    @apply bg-white/70 backdrop-blur-md border border-white/40 rounded-3xl p-6 shadow-xl shadow-purple-500/10;
+  }
+
+  .glass-nav {
+    @apply sticky top-0 z-50 bg-white/30 backdrop-blur-lg border-b border-white/20;
+  }
+}
